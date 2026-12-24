@@ -24,7 +24,7 @@ El [detalle del modelo y los experimentos](modelo.md) recoge los esquemas de rel
 
 ### Ventas
 
-<!-- Pendiente de validar en Cloudinary ![Panel de ventas de Power BI con margen, importe bruto, distribución por categoría y filtros de temporada](https://res.cloudinary.com/gljko2zb/image/upload/tech/ventas-insights/panel-ventas.png) -->
+![Panel de ventas de Power BI con margen, importe bruto, distribución por categoría y filtros de temporada](https://res.cloudinary.com/gljko2zb/image/upload/v1798116738/tech/ventas-insights/panel-ventas.png)
 
 Las 10.000 filas de ventas suman **5.339.040,17 €** de importe bruto. Las bicicletas y los componentes concentran el **65,91 %** de ese importe.
 
@@ -40,7 +40,7 @@ El margen del panel es del **41,80 %**. La medida descuenta el coste de producto
 
 ### Logística
 
-<!-- Pendiente de validar en Cloudinary ![Panel de logística de Power BI con entregas mensuales y reparto por estado del pedido](https://res.cloudinary.com/gljko2zb/image/upload/tech/ventas-insights/panel-logistica.png) -->
+![Panel de logística de Power BI con entregas mensuales y reparto por estado del pedido](https://res.cloudinary.com/gljko2zb/image/upload/v1798116738/tech/ventas-insights/panel-logistica.png)
 
 | Estado | Envíos | Porcentaje |
 | --- | ---: | ---: |
