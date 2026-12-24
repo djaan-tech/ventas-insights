@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ventas Insights · Adventure Works</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1310px;padding:0 5vw 40px;background:#f7f8fc;color:#172444;font:17px/1.55 system-ui,sans-serif}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+header,footer{padding:24px 0;border-bottom:1px solid #cdd4e4}
+header b{font-size:21px;letter-spacing:-.7px}b i{color:#4958db;font-style:normal}
+a{color:#3544be;text-underline-offset:4px}nav a{text-decoration:none;font-size:15px}a:hover{text-decoration:underline}
+section{padding:50px 0;border-bottom:1px solid #cdd4e4}
+small{font:600 13px monospace;letter-spacing:.1em;color:#4352cb;text-transform:uppercase}
+h1,h2{line-height:1.04;letter-spacing:-.055em;margin:15px 0 24px}
+h1{font-size:clamp(43px,6vw,82px)}h2{font-size:clamp(32px,4vw,54px)}
+p{max-width:71ch;color:#42516d}
+.hero,.pair{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%}
+.chart{background:#152449;color:white;padding:8%;border-radius:20px;font-size:14px}
+.chart div{display:flex;justify-content:space-between;margin-top:18px}
+.chart i{display:block;background:linear-gradient(to right,#71e6cd var(--w),#344567 var(--w));height:10px;border-radius:6px;margin-top:6px}
+.chart strong{font-size:clamp(28px,3vw,44px);display:block;letter-spacing:-.04em}
+.image{display:block;text-align:right;font-size:14px;margin:24px 0}
+img{display:block;width:100%;border:1px solid #cdd4e4;border-radius:10px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:13px 10px;border-bottom:1px solid #d5daeb}
+thead{background:#e5e9fb;color:#26388a}
+.pair td,.pair th:not(:first-child){text-align:right}
+summary{cursor:pointer;color:#3448c1;font-weight:600;padding:14px 0}
+details{margin-top:24px}
+@media(max-width:850px){.hero,.pair{display:block}.chart{margin-top:25px}section{padding:34px 0}nav{gap:12px}th,td{font-size:13px;padding:10px 4px}table{overflow-wrap:anywhere}.pair td{white-space:nowrap}body{padding:0 4vw 32px}.pair th{font-size:12px}}
+</style>
+<header><b><i>▥</i> Ventas Insights</b><nav><a href="#ventas">Ventas</a><a href="#logistica">Logística</a><a href="#mineria">Minería</a><a href="https://github.com/djaan-tech/ventas-insights">GitHub ↗</a></nav></header>
+<main>
+<section class="hero"><div><small>Adventure Works · Power BI + KNIME</small>
+<h1>Qué vendemos y cómo llega</h1>
+<p>Estudiamos 10.000 líneas de venta y 10.000 envíos para entender qué productos concentran los ingresos y dónde se registran retrasos y devoluciones.</p>
+<p>Proyecto académico en equipo con datos sintéticos.</p></div>
+<div class="chart">Ventas brutas por categoría<strong>5.339.040,17 €</strong>
+<div>Bicicleta<b>36,13 %</b></div><i style="--w:90.32500000000002%"></i>
+<div>Componente<b>29,78 %</b></div><i style="--w:74.45%"></i>
+<div>Accesorio<b>19,51 %</b></div><i style="--w:48.775%"></i>
+<div>Ropa<b>9,75 %</b></div><i style="--w:24.375%"></i>
+<div>Herramienta<b>4,82 %</b></div><i style="--w:12.05%"></i>
+<div>0 % <span>Escala de participación</span> 40 %</div></div></section>
+<section id="ventas"><small>01 / Ventas · Power BI</small>
+<h2>Dos categorías reúnen el 65,91 % de las ventas</h2>
+<p>Relacionamos cada venta con el catálogo de 3.000 productos. Las bicicletas y los componentes suman casi dos tercios del importe bruto.</p>
+<a class="image" href="https://res.cloudinary.com/gljko2zb/image/upload/v1798116738/tech/ventas-insights/panel-ventas.png" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/gljko2zb/image/upload/v1798116738/tech/ventas-insights/panel-ventas.png" alt="Panel de ventas de Power BI con margen, importe bruto, distribución por categoría y filtros de temporada"><span>Ampliar imagen ↗</span></a>
+<div class="pair"><table aria-label="Ventas por categoría"><thead><tr><th>Categoría</th><th>Ventas brutas</th><th>Peso en el total</th></tr></thead><tbody><tr><th scope="row">Bicicleta</th><td>1.929.081,94 €</td><td>36,13 %</td></tr>
+<tr><th scope="row">Componente</th><td>1.589.854,69 €</td><td>29,78 %</td></tr>
+<tr><th scope="row">Accesorio</th><td>1.041.876,28 €</td><td>19,51 %</td></tr>
+<tr><th scope="row">Ropa</th><td>520.775,87 €</td><td>9,75 %</td></tr>
+<tr><th scope="row">Herramienta</th><td>257.451,39 €</td><td>4,82 %</td></tr></tbody></table><div><h3>Cómo calculamos el margen</h3>
+<p>Restamos 3.107.490,92 € de coste de producto a las ventas brutas y dividimos la diferencia entre esas ventas. El margen del 41,80 % deja fuera 163.536,96 € de descuentos.</p>
+<a href="https://github.com/djaan-tech/ventas-insights/blob/main/ventas.csv">Consultar datos en CSV ↗</a></div></div>
+<details><summary>Ver modelo de ventas y tablas de hechos</summary><a class="image" href="https://res.cloudinary.com/gljko2zb/image/upload/v1798113524/tech/ventas-insights/modelo-ventas.png" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/gljko2zb/image/upload/v1798113524/tech/ventas-insights/modelo-ventas.png" alt="Modelo de ventas de Power BI con tablas de ventas, oportunidades, retención y dimensiones asociadas"><span>Ampliar imagen ↗</span></a><table aria-label="Modelo de ventas"><thead><tr><th>Tabla de hechos</th><th>Qué representa</th><th>Pregunta</th></tr></thead><tbody><tr><th scope="row">FactVentas</th><td>Importe, coste, descuento y unidades de la operación.</td><td>¿Qué parte del importe bruto procede de las bicicletas?</td></tr>
+<tr><th scope="row">FactOportunidad</th><td>Oportunidad y probabilidad de éxito.</td><td>¿Qué volumen de negocio se espera si se pondera cada oportunidad?</td></tr>
+<tr><th scope="row">FactRetencion</th><td>Situación del cliente en un periodo.</td><td>¿Cuánto tiempo ha pasado desde la última compra?</td></tr></tbody></table></details></section>
+<section id="logistica"><small>02 / Logística · Power BI</small>
+<h2>982 envíos registraron retrasos</h2>
+<p>El estado de cada envío permite distinguir entregas, retrasos y devoluciones. Para medir la puntualidad habría que contrastar la fecha prometida con la fecha real.</p>
+<a class="image" href="https://res.cloudinary.com/gljko2zb/image/upload/v1798116738/tech/ventas-insights/panel-logistica.png" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/gljko2zb/image/upload/v1798116738/tech/ventas-insights/panel-logistica.png" alt="Panel de logística de Power BI con entregas mensuales y reparto por estado del pedido"><span>Ampliar imagen ↗</span></a>
+<div class="pair"><table aria-label="Envíos por estado"><thead><tr><th>Estado</th><th>Envíos</th><th>Porcentaje</th></tr></thead><tbody><tr><th scope="row">Entregado</th><td>8.513</td><td>85,13 %</td></tr>
+<tr><th scope="row">Retrasado</th><td>982</td><td>9,82 %</td></tr>
+<tr><th scope="row">Devuelto</th><td>505</td><td>5,05 %</td></tr>
+<tr><th scope="row">Total</th><td>10.000</td><td>100 %</td></tr></tbody></table><div><h3>Cómo leer el 85,13 %</h3>
+<p>La tarjeta «Entregas a tiempo» cuenta los registros marcados como entregados. Los otros 1.487 envíos se reparten entre retrasos y devoluciones.</p>
+<a href="https://github.com/djaan-tech/ventas-insights/blob/main/envios.csv">Consultar datos en CSV ↗</a></div></div>
+<details><summary>Ver modelo de logística y tablas de hechos</summary><a class="image" href="https://res.cloudinary.com/gljko2zb/image/upload/v1798113529/tech/ventas-insights/modelo-logistica.png" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/gljko2zb/image/upload/v1798113529/tech/ventas-insights/modelo-logistica.png" alt="Relaciones de envíos, costes e inventario con las dimensiones de logística en Power BI"><span>Ampliar imagen ↗</span></a><table aria-label="Modelo de logistica"><thead><tr><th>Tabla de hechos</th><th>Medidas</th><th>Precaución al agregar</th></tr></thead><tbody><tr><th scope="row">Fact_Envios</th><td>Envíos, días de entrega y daños.</td><td>Verificar que cada fila represente un envío.</td></tr>
+<tr><th scope="row">Fact_Costos</th><td>Coste de transporte y kilómetros.</td><td>Dividir el coste total entre la distancia total para calcular el coste por kilómetro.</td></tr>
+<tr><th scope="row">Fact_Inventario</th><td>Existencias disponibles y nivel de servicio.</td><td>Comparar cortes temporales equivalentes.</td></tr></tbody></table></details></section>
+<section id="mineria"><small>03 / Minería de datos · KNIME</small>
+<h2>¿Qué influye en los retrasos?</h2>
+<p>Comparamos tres árboles de decisión. Empezamos por la meteorología, añadimos la modalidad de transporte y después incorporamos el tipo de ruta. También estudiamos la evolución de los pedidos, los perfiles de ruta y los daños.</p>
+<table aria-label="Experimentos en KNIME"><thead><tr><th>Método</th><th>Variables del ejercicio</th><th>Lectura</th></tr></thead><tbody><tr><th scope="row">Árbol de decisión</th><td>Condición meteorológica, modalidad y tipo de ruta.</td><td>Se probaron tres conjuntos de variables, añadiendo primero la modalidad y después la ruta para clasificar retrasos.</td></tr>
+<tr><th scope="row">Series temporales</th><td>Costes, existencias y pedidos por periodo.</td><td>Las previsiones a corto plazo presentaron poca variación en las series simuladas.</td></tr>
+<tr><th scope="row">K-means</th><td>Tiempo y coste de transporte.</td><td>La visualización distinguió tres grupos de rutas con perfiles de coste y duración distintos.</td></tr>
+<tr><th scope="row">Reglas de asociación</th><td>Modalidad, embalaje y daños.</td><td>Se exploró la coincidencia entre transporte marítimo, palés y daños en los envíos.</td></tr></tbody></table>
+<p>La coincidencia entre embalaje y daños puede depender del producto o la ruta. Para decidir si conviene cambiar el embalaje habría que comparar envíos equivalentes con datos independientes.</p>
+<a href="https://github.com/djaan-tech/ventas-insights/blob/main/modelo.md">Ver medidas DAX y experimentos ↗</a></section>
+</main><footer>Adventure Works · Capturas estáticas de Power BI<a href="https://github.com/djaan-tech/ventas-insights/blob/main/indicadores.py">Reproducir indicadores con Python ↗</a></footer>
+</html>
