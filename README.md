@@ -1,5 +1,7 @@
 # Ventas Insights
 
+**[Ver la presentación de Ventas Insights con los paneles de Power BI y las tablas ↗](https://djaan-ventas-insights.vercel.app/)**
+
 **Inteligencia de negocio y minería de datos · Excel · VBA · SQL Server Analysis Services · Power BI · DAX · KNIME**
 
 Proyecto académico en equipo basado en el caso Adventure Works. Dos modelos permiten estudiar los ingresos por categoría de producto y la distribución de los envíos por estado. Las cifras proceden de datos sintéticos preparados para la práctica.
