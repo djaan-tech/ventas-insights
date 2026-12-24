@@ -52,15 +52,41 @@ Proporción entregada =
     )
 ```
 
-## Minería de datos
+## Minería de datos para marketing
 
-El análisis posterior en KNIME exploró cuatro preguntas. El objetivo fue comparar métodos sobre el caso académico.
+En la recuperación individual de Adventure Works utilicé el complemento **SQL Server Data Mining para Excel**. El departamento de marketing quería personalizar las campañas y decidir cuándo ofrecer un regalo. Preparé cuatro conjuntos de datos, uno por técnica.
 
-| Método | Variables del ejercicio | Lectura |
+| Técnica | Unidad de análisis | Preparación |
 | --- | --- | --- |
-| Árbol de decisión | Condición meteorológica, modalidad y tipo de ruta. | Se probaron tres conjuntos de variables, añadiendo primero la modalidad y después la ruta para clasificar retrasos. |
-| Series temporales | Costes, existencias y pedidos por periodo. | Las previsiones a corto plazo presentaron poca variación en las series simuladas. |
-| K-means | Tiempo y coste de transporte. | La visualización distinguió tres grupos de rutas con perfiles de coste y duración distintos. |
-| Reglas de asociación | Modalidad, embalaje y daños. | Se exploró la coincidencia entre transporte marítimo, palés y daños en los envíos. |
+| Árboles de decisión | Respuesta a una campaña | Crucé las respuestas con la ficha del cliente y la oferta de cada campaña. |
+| Segmentación | Cliente | Resumí el número de compras, el gasto total y el importe medio por compra. |
+| Reglas de asociación | Cesta | Agrupé los códigos de producto por identificador de transacción. |
+| Series temporales | Día | Separé los ingresos diarios del número de transacciones. |
 
-Una asociación entre embalaje y daños podría depender de la ruta o del tipo de producto. Antes de proponer un cambio operativo habría que comparar envíos equivalentes y validar los patrones con datos independientes.
+### ¿Cuándo conviene ofrecer un regalo?
+
+En seis iteraciones del árbol estudié el perfil del cliente, el canal, la ciudad, los incentivos y el tiempo de respuesta. En una de ellas invertí la pregunta y usé la compra y la oferta para identificar ciudades con compradores.
+
+La comparación general y el análisis por segmento ofrecieron lecturas distintas.
+
+| Grupo analizado | Porcentaje de compra observado |
+| --- | ---: |
+| Ofertas con regalo | 25,34 % |
+| Ofertas sin regalo | 42,85 % |
+| Con regalo y sin descuento, para clientes de ingresos medios o altos fuera del segmento High-Value | 78–84 % |
+
+El último intervalo corresponde a ramas concretas del árbol. Para saber si el regalo mejora la conversión habría que comparar ofertas con y sin regalo dentro del mismo perfil. En las campañas de eventos, las respuestas de los primeros siete días concentraron una mayor probabilidad de compra.
+
+### ¿A quién dirigir la oferta?
+
+La primera segmentación distinguió a los clientes de mayor gasto de los que compraban a menudo por importes pequeños. Al incorporar edad e ingresos, destacó un grupo de clientes de **25 a 35 años con ingresos medios** y gasto elevado. La propuesta fue adaptar las recompensas al comportamiento de compra.
+
+### ¿Qué productos ofrecer juntos?
+
+BK-005 fue el artículo más frecuente. El análisis de cestas exploró la combinación de BK-010, ACC-015 y BK-005. A partir de las asociaciones entre bicicletas y complementos propuse probar un «Pack Aventura» y sugerir accesorios en el carrito. Su impacto en las ventas quedó pendiente de validación.
+
+### ¿Cuánto se facturará y cuántos pedidos habrá que preparar?
+
+La previsión de ingresos apuntaba a una subida durante la semana siguiente al cierre de los datos. Para el almacén, la serie de transacciones anticipaba un pico de cuatro operaciones diarias entre viernes y sábado. La propuesta fue reforzar el turno del viernes por la tarde.
+
+Fuente del análisis de marketing · *Recuperación de minería de datos*, 29 de enero de 2026, páginas 3–26.

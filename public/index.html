@@ -32,7 +32,7 @@ details{margin-top:24px}
 </style>
 <header><b><i>▥</i> Ventas Insights</b><nav><a href="#ventas">Ventas</a><a href="#logistica">Logística</a><a href="#mineria">Minería</a><a href="https://github.com/djaan-tech/ventas-insights">GitHub ↗</a></nav></header>
 <main>
-<section class="hero"><div><small>Adventure Works · Power BI + KNIME</small>
+<section class="hero"><div><small>Adventure Works · Power BI + Excel</small>
 <h1>Qué vendemos y cómo llega</h1>
 <p>Estudiamos 10.000 líneas de venta y 10.000 envíos para entender qué productos concentran los ingresos y dónde se registran retrasos y devoluciones.</p>
 <p>Proyecto académico en equipo con datos sintéticos.</p></div>
@@ -70,14 +70,27 @@ details{margin-top:24px}
 <details><summary>Ver modelo de logística y tablas de hechos</summary><a class="image" href="https://res.cloudinary.com/gljko2zb/image/upload/v1798113529/tech/ventas-insights/modelo-logistica.png" target="_blank" rel="noopener"><img src="https://res.cloudinary.com/gljko2zb/image/upload/v1798113529/tech/ventas-insights/modelo-logistica.png" alt="Relaciones de envíos, costes e inventario con las dimensiones de logística en Power BI"><span>Ampliar imagen ↗</span></a><table aria-label="Modelo de logistica"><thead><tr><th>Tabla de hechos</th><th>Medidas</th><th>Precaución al agregar</th></tr></thead><tbody><tr><th scope="row">Fact_Envios</th><td>Envíos, días de entrega y daños.</td><td>Verificar que cada fila represente un envío.</td></tr>
 <tr><th scope="row">Fact_Costos</th><td>Coste de transporte y kilómetros.</td><td>Dividir el coste total entre la distancia total para calcular el coste por kilómetro.</td></tr>
 <tr><th scope="row">Fact_Inventario</th><td>Existencias disponibles y nivel de servicio.</td><td>Comparar cortes temporales equivalentes.</td></tr></tbody></table></details></section>
-<section id="mineria"><small>03 / Minería de datos · KNIME</small>
-<h2>¿Qué influye en los retrasos?</h2>
-<p>Comparamos tres árboles de decisión. Empezamos por la meteorología, añadimos la modalidad de transporte y después incorporamos el tipo de ruta. También estudiamos la evolución de los pedidos, los perfiles de ruta y los daños.</p>
-<table aria-label="Experimentos en KNIME"><thead><tr><th>Método</th><th>Variables del ejercicio</th><th>Lectura</th></tr></thead><tbody><tr><th scope="row">Árbol de decisión</th><td>Condición meteorológica, modalidad y tipo de ruta.</td><td>Se probaron tres conjuntos de variables, añadiendo primero la modalidad y después la ruta para clasificar retrasos.</td></tr>
-<tr><th scope="row">Series temporales</th><td>Costes, existencias y pedidos por periodo.</td><td>Las previsiones a corto plazo presentaron poca variación en las series simuladas.</td></tr>
-<tr><th scope="row">K-means</th><td>Tiempo y coste de transporte.</td><td>La visualización distinguió tres grupos de rutas con perfiles de coste y duración distintos.</td></tr>
-<tr><th scope="row">Reglas de asociación</th><td>Modalidad, embalaje y daños.</td><td>Se exploró la coincidencia entre transporte marítimo, palés y daños en los envíos.</td></tr></tbody></table>
-<p>La coincidencia entre embalaje y daños puede depender del producto o la ruta. Para decidir si conviene cambiar el embalaje habría que comparar envíos equivalentes con datos independientes.</p>
+<section id="mineria"><small>03 / Minería de datos · Marketing</small>
+<h2>¿A quién ofrecer un regalo?</h2>
+<p>En la recuperación individual de Adventure Works utilicé el complemento <strong>SQL Server Data Mining para Excel</strong>. El departamento de marketing quería personalizar las campañas y decidir cuándo ofrecer un regalo. Preparé cuatro conjuntos de datos, uno por técnica.</p>
+<table aria-label="Preparación de datos"><thead><tr><th>Técnica</th><th>Unidad de análisis</th><th>Preparación</th></tr></thead><tbody><tr><th scope="row">Árboles de decisión</th><td>Respuesta a una campaña</td><td>Crucé las respuestas con la ficha del cliente y la oferta de cada campaña.</td></tr>
+<tr><th scope="row">Segmentación</th><td>Cliente</td><td>Resumí el número de compras, el gasto total y el importe medio por compra.</td></tr>
+<tr><th scope="row">Reglas de asociación</th><td>Cesta</td><td>Agrupé los códigos de producto por identificador de transacción.</td></tr>
+<tr><th scope="row">Series temporales</th><td>Día</td><td>Separé los ingresos diarios del número de transacciones.</td></tr></tbody></table>
+<h3>¿Cuándo conviene ofrecer un regalo?</h3>
+<p>En seis iteraciones del árbol estudié el perfil del cliente, el canal, la ciudad, los incentivos y el tiempo de respuesta. En una de ellas invertí la pregunta y usé la compra y la oferta para identificar ciudades con compradores.</p>
+<p>La comparación general y el análisis por segmento ofrecieron lecturas distintas.</p>
+<table aria-label="Conversión por oferta"><thead><tr><th>Grupo analizado</th><th>Porcentaje de compra observado</th></tr></thead><tbody><tr><th scope="row">Ofertas con regalo</th><td>25,34 %</td></tr>
+<tr><th scope="row">Ofertas sin regalo</th><td>42,85 %</td></tr>
+<tr><th scope="row">Con regalo y sin descuento, para clientes de ingresos medios o altos fuera del segmento High-Value</th><td>78–84 %</td></tr></tbody></table>
+<p>El último intervalo corresponde a ramas concretas del árbol. Para saber si el regalo mejora la conversión habría que comparar ofertas con y sin regalo dentro del mismo perfil. En las campañas de eventos, las respuestas de los primeros siete días concentraron una mayor probabilidad de compra.</p>
+<h3>¿A quién dirigir la oferta?</h3>
+<p>La primera segmentación distinguió a los clientes de mayor gasto de los que compraban a menudo por importes pequeños. Al incorporar edad e ingresos, destacó un grupo de clientes de <strong>25 a 35 años con ingresos medios</strong> y gasto elevado. La propuesta fue adaptar las recompensas al comportamiento de compra.</p>
+<h3>¿Qué productos ofrecer juntos?</h3>
+<p>BK-005 fue el artículo más frecuente. El análisis de cestas exploró la combinación de BK-010, ACC-015 y BK-005. A partir de las asociaciones entre bicicletas y complementos propuse probar un «Pack Aventura» y sugerir accesorios en el carrito. Su impacto en las ventas quedó pendiente de validación.</p>
+<h3>¿Cuánto se facturará y cuántos pedidos habrá que preparar?</h3>
+<p>La previsión de ingresos apuntaba a una subida durante la semana siguiente al cierre de los datos. Para el almacén, la serie de transacciones anticipaba un pico de cuatro operaciones diarias entre viernes y sábado. La propuesta fue reforzar el turno del viernes por la tarde.</p>
+<p>Fuente del análisis de marketing · *Recuperación de minería de datos*, 29 de enero de 2026, páginas 3–26.</p>
 <a href="https://github.com/djaan-tech/ventas-insights/blob/main/modelo.md">Ver medidas DAX y experimentos ↗</a></section>
 </main><footer>Adventure Works · Capturas estáticas de Power BI<a href="https://github.com/djaan-tech/ventas-insights/blob/main/indicadores.py">Reproducir indicadores con Python ↗</a></footer>
 </html>

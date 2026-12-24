@@ -2,9 +2,9 @@
 
 **[Ver la presentación de Ventas Insights con los paneles de Power BI y las tablas ↗](https://djaan-ventas-insights.vercel.app/)**
 
-**Inteligencia de negocio y minería de datos · Excel · VBA · SQL Server Analysis Services · Power BI · DAX · KNIME**
+**Inteligencia de negocio y minería de datos · Excel · VBA · SQL Server Analysis Services · Power BI · DAX · SQL Server Data Mining para Excel**
 
-Proyecto académico en equipo basado en el caso Adventure Works. Dos modelos permiten estudiar los ingresos por categoría de producto y la distribución de los envíos por estado. Las cifras proceden de datos sintéticos preparados para la práctica.
+El proyecto combina el análisis en equipo de ventas y logística con un estudio individual de marketing para Adventure Works. Dos modelos permiten estudiar los ingresos por categoría de producto y la distribución de los envíos por estado. Las cifras proceden de datos sintéticos preparados para la práctica.
 
 ## Problema
 
@@ -18,7 +18,7 @@ Las ventas, las oportunidades y el inventario se registran a distinta escala. Un
 | Modelado | Diseñar hechos, dimensiones y cubos OLAP para las dos áreas. | Separar movimientos de envío de observaciones de inventario. |
 | Preparación | Generar datos sintéticos para Power BI con VBA en ventas y Google Colab en logística. | Seleccionar claves de producto existentes para cada línea de venta. |
 | Visualización | Crear medidas DAX y diez páginas de informe por área. | Comparar el margen bruto con el peso de cada categoría. |
-| Minería | Explorar clasificación, series temporales, agrupación y reglas de asociación. | Estudiar cómo cambia el árbol de retrasos al introducir la modalidad de transporte y el tipo de ruta. |
+| Minería | Preparar datos de campañas, clientes, cestas y series diarias en Excel. | Comparar la conversión de ofertas con y sin regalo por perfil de cliente. |
 
 El [detalle del modelo y los experimentos](modelo.md) recoge los esquemas de relaciones, las medidas y las limitaciones de cada análisis.
 
@@ -52,6 +52,12 @@ El margen del panel es del **41,80 %**. La medida descuenta el coste de producto
 | **Total** | **10.000** | **100 %** |
 
 La tarjeta «Entregas a tiempo» cuenta registros con estado `Entregado`. Para medir puntualidad de forma independiente habría que comparar las fechas prometidas con las reales. El porcentaje de la tabla describe el estado registrado.
+
+### Marketing y minería de datos
+
+La recuperación individual estudia cómo personalizar campañas, combinar productos y prever la demanda. La conversión observada fue del **25,34 % con regalo** y del **42,85 % sin regalo**. El árbol de decisión identificó perfiles con resultados distintos, lo que llevó a proponer pruebas segmentadas.
+
+[Consultar los cuatro análisis de marketing](modelo.md#minería-de-datos-para-marketing)
 
 ## Reproducir los indicadores
 
