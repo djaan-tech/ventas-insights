@@ -1,6 +1,6 @@
 # Ventas Insights
 
-**[Ver la presentación de Ventas Insights con los paneles de Power BI y las tablas ↗](https://djaan-ventas-insights.vercel.app/)**
+**[→ Ventas Insights](https://djaan-ventas-insights.vercel.app/)**
 
 **Inteligencia de negocio y minería de datos · Excel · VBA · SQL Server Analysis Services · Power BI · DAX · SQL Server Data Mining para Excel**
 
