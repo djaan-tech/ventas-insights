@@ -55,13 +55,15 @@ La tarjeta «Entregas a tiempo» cuenta registros con estado `Entregado`. Para m
 
 ### Marketing y minería de datos
 
-La recuperación individual estudia cómo personalizar campañas, combinar productos y prever la demanda. La conversión observada fue del **25,34 % con regalo** y del **42,85 % sin regalo**. El árbol de decisión identificó perfiles con resultados distintos, lo que llevó a proponer pruebas segmentadas.
+La recuperación individual estudia cómo personalizar campañas, combinar productos y prever la demanda. En la hoja «Arbol», la variable TieneRegalo marca las ofertas que incluyen un kit de mantenimiento, un accesorio gratuito o el envío gratis. Al contar las 1.000 respuestas de la hoja, hubo 75 compras entre las 300 ofertas con regalo (25 %) y 195 entre las 700 sin regalo (27,86 %). El informe de la recuperación recoge otros porcentajes en el análisis del árbol. La diferencia queda pendiente de aclarar.
 
 [Consultar los cuatro análisis de marketing](modelo.md#minería-de-datos-para-marketing)
 
 ## Reproducir los indicadores
 
-Los dos CSV contienen los agregados de las hojas del ejercicio. Se pueden consultar en [ventas por categoría](ventas.csv) y [envíos por estado](envios.csv). El script utiliza la biblioteca estándar de Python 3 y calcula los porcentajes a partir de los importes y recuentos, antes de redondear.
+Los dos CSV contienen los agregados de las hojas del ejercicio. Se pueden consultar en [ventas por categoría](ventas.csv) y [envíos por estado](envios.csv). El resumen de envíos agrupa los 10.000 registros originales de Fact_Envios en tres filas, una por estado. Permite comprobar el reparto global. Para estudiar rutas o tiempos de entrega se necesitan los registros individuales.
+
+El script `indicadores.py` se añadió al preparar el portfolio, después del trabajo académico. Utiliza la biblioteca estándar de Python 3 y calcula los porcentajes a partir de los importes y recuentos, antes de redondear.
 
 ```sh
 python indicadores.py

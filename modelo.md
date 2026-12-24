@@ -67,7 +67,11 @@ En la recuperación individual de Adventure Works utilicé el complemento **SQL 
 
 En seis iteraciones del árbol estudié el perfil del cliente, el canal, la ciudad, los incentivos y el tiempo de respuesta. En una de ellas invertí la pregunta y usé la compra y la oferta para identificar ciudades con compradores.
 
-La comparación general y el análisis por segmento ofrecieron lecturas distintas.
+En la hoja «Arbol», la variable TieneRegalo marca las ofertas que incluyen un kit de mantenimiento, un accesorio gratuito o el envío gratis.
+
+Al contar las 1.000 respuestas de la hoja, hubo 75 compras entre las 300 ofertas con regalo (25 %) y 195 entre las 700 sin regalo (27,86 %). El informe de la recuperación recoge otros porcentajes en el análisis del árbol. La diferencia queda pendiente de aclarar.
+
+#### Resultados recogidos en el informe del árbol
 
 | Grupo analizado | Porcentaje de compra observado |
 | --- | ---: |
